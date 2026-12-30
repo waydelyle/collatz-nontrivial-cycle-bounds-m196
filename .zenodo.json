@@ -1,0 +1,23 @@
+{
+  "title": "Rigorous Nontrivial Cycle Bounds for the 3n + 1 Problem up to m <= 196, Certified n = 4 Asymptotic Growth Base g < 1.33363631, and Elementary Incoming-Run Determinant Lemma",
+  "upload_type": "dataset",
+  "description": "Self-contained computer-assisted exclusion of nontrivial positive primitive m-cycles of the shortcut Collatz (3n + 1) map for all m <= 196 (conditional only on Barina's 2^71 convergence floor), extending the multi-peak, q_43 lattice, and 6-branch terminal architecture of Gu (2026) and Reichelt (2026). Includes an elementary 3-adic interpolation-determinant incoming-run bound (k < 2 * 10^12, in the Laurent 1991 / Bugeaud-Laurent 1996 lineage) eliminating Bennett-Bugeaud-Mignotte Theorem 6, an inductive n = 4, k = 7 certified asymptotic growth base g < 1.33363631 verified across 36,683 boxes (and independently 32,761 boxes in 768-bit Arb), 768-bit Arb cut-ladder certificates (M* = 192 pure, 193 Tier 1, 196 Tier 2), C++20/GMP 6-branch terminal verification code and receipts (zero survivors across 11,285,555,068 candidates / 10,071,037,453 serial reference tests), pure Init-only Lean 4.37.1 algebraic core and conditional abstract-record reductions (230 theorems, zero Mathlib, standard axioms only), parameterized hypothetical-floor screens for 3n - 1 and 5n + 1 with positive controls, a 65-digit IVT continuous-relaxation sharpness witness at m = 92, and 12 hostile negative controls.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "license": "MIT",
+  "version": "v1.0.0",
+  "keywords": [
+    "Collatz conjecture",
+    "3n+1 problem",
+    "nontrivial cycles",
+    "continued fractions",
+    "interval arithmetic",
+    "computer-assisted proof",
+    "Lean 4"
+  ]
+}

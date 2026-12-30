@@ -1,0 +1,11 @@
+.lake/
+__pycache__/
+*.pyc
+*.o
+*.out
+.DS_Store
+.venv/
+tangent.in
+verify_growth_n4_k7_boxes
+verify_terminal_branches
+terminal_serial_ref

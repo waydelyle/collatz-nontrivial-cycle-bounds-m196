@@ -1,0 +1,158 @@
+{
+  "description": "Six-branch C++20/GMP terminal exclusion receipts for M* = 196 (a in {1, 2}, rho <= 3 - a, hard = 11 - a - rho, 0 survivors across all 6 branches).",
+  "reference_52bit_serial": {
+    "source": "verification/terminal_serial_ref.cpp",
+    "source_sha256": "b1a25d1ec6eea277a827597a23f08acd8da69b0b08d2501fb8b6a5cb050f36eb",
+    "fractional_bits": 52,
+    "leaf_threshold": 12,
+    "totals": {
+      "classes": 445281,
+      "nodes": 4094159622,
+      "direct_tests": 10071037453,
+      "survivors": 0,
+      "summed_seconds": 204.06
+    },
+    "branches": [
+      {
+        "a": 1,
+        "rho": 0,
+        "e": 0,
+        "hard": 10,
+        "classes": 1,
+        "nodes": 138254594,
+        "direct": 397802064,
+        "survivors": 0,
+        "ns": 19486922916
+      },
+      {
+        "a": 1,
+        "rho": 1,
+        "e": 1,
+        "hard": 9,
+        "classes": 922,
+        "nodes": 293606090,
+        "direct": 744653805,
+        "survivors": 0,
+        "ns": 16487046834
+      },
+      {
+        "a": 1,
+        "rho": 1,
+        "e": 2,
+        "hard": 9,
+        "classes": 148239,
+        "nodes": 2645596400,
+        "direct": 6645168250,
+        "survivors": 0,
+        "ns": 133565315042
+      },
+      {
+        "a": 1,
+        "rho": 2,
+        "e": 2,
+        "hard": 8,
+        "classes": 295171,
+        "nodes": 993725004,
+        "direct": 2224414737,
+        "survivors": 0,
+        "ns": 33187724209
+      },
+      {
+        "a": 2,
+        "rho": 0,
+        "e": 0,
+        "hard": 9,
+        "classes": 1,
+        "nodes": 7147744,
+        "direct": 24307054,
+        "survivors": 0,
+        "ns": 904326959
+      },
+      {
+        "a": 2,
+        "rho": 1,
+        "e": 1,
+        "hard": 8,
+        "classes": 947,
+        "nodes": 15829790,
+        "direct": 34691543,
+        "survivors": 0,
+        "ns": 424429334
+      }
+    ]
+  },
+  "independent_53bit_checker": {
+    "source": "verification/verify_terminal_branches.cpp",
+    "source_sha256": "9baf733abd126fc85ec4680e15d5060a35aef15a7d4f8eb54ca0e9c1ea1222bd",
+    "fractional_bits": 53,
+    "leaf_threshold": 15,
+    "totals": {
+      "classes": 445281,
+      "nodes": 3773921295,
+      "direct_candidates": 11285555068,
+      "survivors": 0
+    },
+    "branches": [
+      {
+        "a": 1,
+        "rho": 0,
+        "e": 0,
+        "hard": 10,
+        "classes": 1,
+        "nodes": 136092316,
+        "direct": 398970676,
+        "survivors": 0
+      },
+      {
+        "a": 1,
+        "rho": 1,
+        "e": 1,
+        "hard": 9,
+        "classes": 922,
+        "nodes": 273586953,
+        "direct": 829358968,
+        "survivors": 0
+      },
+      {
+        "a": 1,
+        "rho": 1,
+        "e": 2,
+        "hard": 9,
+        "classes": 148239,
+        "nodes": 2418648898,
+        "direct": 7452844207,
+        "survivors": 0
+      },
+      {
+        "a": 1,
+        "rho": 2,
+        "e": 2,
+        "hard": 8,
+        "classes": 295171,
+        "nodes": 923743771,
+        "direct": 2540079181,
+        "survivors": 0
+      },
+      {
+        "a": 2,
+        "rho": 0,
+        "e": 0,
+        "hard": 9,
+        "classes": 1,
+        "nodes": 7060016,
+        "direct": 24427797,
+        "survivors": 0
+      },
+      {
+        "a": 2,
+        "rho": 1,
+        "e": 1,
+        "hard": 8,
+        "classes": 947,
+        "nodes": 14789341,
+        "direct": 39874239,
+        "survivors": 0
+      }
+    ]
+  }
+}

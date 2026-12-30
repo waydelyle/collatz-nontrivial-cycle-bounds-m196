@@ -1,0 +1,35 @@
+{
+  "n_variables": 4,
+  "k_crossings": 7,
+  "beta": "0.230789",
+  "R_certified": "1.2475",
+  "R_rejected_control": "1.2350",
+  "exact_growth_base_value": "1.3336363078149879377",
+  "strict_upper_bound": "1.33363631",
+  "ideal_n3_pair_triple_barrier": "1.33746485015425",
+  "gu_2026_growth_base": "1.37665686717",
+  "local_n5_central_u0_reference": "1.32813520059",
+  "local_n5_note": "Point evaluation at u=0 only; not a global five-variable box certificate.",
+  "certifiers": [
+    {
+      "name": "arb768_128grid_branch_and_bound",
+      "R": "1.2475",
+      "visited_boxes": 32761,
+      "result": "CERTIFIED",
+      "rejected_controls": [
+        "1.210",
+        "1.238"
+      ]
+    },
+    {
+      "name": "cpp20_1024grid_integer_dual",
+      "source": "verification/verify_growth_n4_k7_boxes.cpp",
+      "input_archive": "certificates/asym_growth_n4_k7_tangent.tar.xz",
+      "R": "1.2475",
+      "visited_boxes": 36683,
+      "result": "CERTIFIED",
+      "rejected_control_R": "1.2350",
+      "rejected_control_node": 25669
+    }
+  ]
+}
